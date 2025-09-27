@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    background-color: #ffb6c1;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+body h1 {
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 3rem;
+    font-family:Blippo Black CY;
+ 
+
+}
