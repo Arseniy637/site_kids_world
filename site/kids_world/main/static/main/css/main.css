@@ -1,0 +1,59 @@
+body {
+    background: #FFD973;
+}
+
+.logo {
+    size: 50px;
+}
+aside {
+    float: left;
+    background: #57d6f9;
+    padding: 2,5%;
+    width: 20%;
+    height: 100vh;
+    color: #fff;
+    border-right: 5px solid #4d4d4d;
+}
+
+aside img {
+    width: 290px;
+}
+
+aside .logo {
+    font-size: 20px;
+    margin-left: 10px;
+    font-weight: bold;
+    text-align: center;
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+
+}
+
+aside h3 {
+    margin-top: 50px;
+    margin-left: 30px;
+    font-size: 30px;
+    display: flex;
+
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside ul li {
+    color: #fff;
+    display: block;
+    margin-top: 17px;
+    margin-left: 20px;
+    font-size: 20px;
+    transition: all .4s ease;
+}
+
+aside ul li:hover, aside ul a:hover {
+    color:  #476db3;
+    text-decoration: none;
+    transform: scale(1.05);
+}
+

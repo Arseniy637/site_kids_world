@@ -1,28 +1,8 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <link rel="stylesheet" href="style.css"> 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Детский мир - Интернет-магазин игрушек</title>
+{% extends 'main/layout.html'%}
 
-</head>
-<body>
-    <header>
-        <div class="logo">Детский мир</div>
-        <p>Лучшие игрушки для ваших детей</p>
-    </header>
-    
-    <nav>
-        <ul>
-            <li><button onclick="alert('Вы уже на главной')">Главная</button></li>
-            <li><button onclick="alert('Каталог пока не доступен')">Каталог</button><li>
-            <li><button onclick="alert('Мы - люди')">О нас </button></li>
-            <li><button onclick="alert('Ищем нужного курьера')">Доставка</button></li>
-            <li><button onclick="alert('+7-987-654-32-10')">Контакты</button></li>
-        </ul>
-    </nav>
-    
+{% block title %}Детский мир - Интернет-магазин игрушек{% endblock %}
+
+{% block content %}
     <div class="container">
         <div class="banner">
             <h2>Специальное предложение!</h2>
@@ -87,15 +67,5 @@
             </div>
         </div>
     </div>
-    
-    <footer>
-        <div class="footer-links">
-            <a href="#">О компании</a>
-            <a href="#">Доставка и оплата</a>
-            <a href="#">Гарантия и возврат</a>
-            <a href="#">Контакты</a>
-        </div>
-        <p>© 2025 evil corp - Интернет-магазин игрушек с подвохом. Все права защищены.</p>
-    </footer>
-</body>
-</html>
+
+{% endblock %}
